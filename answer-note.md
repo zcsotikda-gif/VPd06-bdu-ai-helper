@@ -13,7 +13,7 @@
 
 12 автоматических тестов проходят без сети и ключей. Ключ хранится только в `.env`, в репозитории его нет.
 
-**Отличия от урока:** в уроке используется ProxyAPI (OpenAI/Claude). ProxyAPI из России недоступен, поэтому задание выполнено через z.ai — это тот же OpenAI-совместимый протокол Chat Completions, логика кода не изменилась, поменялось только подключение (`docs.z.ai/guides/overview/quick-start`). Дополнительно: модель из задания `claude-sonnet-4-5` снята с поддержки Anthropic 30.11.2026 (`platform.claude.com/docs/en/about-claude/model-deprecations`). При работе нашёл: при небольшой глубине размышлений (`reasoning_effort=low`) GLM-5.4 отвечает сразу и ход размышлений не возвращает, поэтому по умолчанию стоит `max`.
+**Отличия от урока:** в уроке используется ProxyAPI, но задание выполнено через z.ai по действующей подписке — это тот же OpenAI-совместимый протокол Chat Completions, логика кода не изменилась, поменялось только подключение (`docs.z.ai/guides/overview/quick-start`). Дополнительно: модель из задания `claude-sonnet-4-5` снята с поддержки Anthropic 30.11.2026 (`platform.claude.com/docs/en/about-claude/model-deprecations`). При работе нашёл: при небольшой глубине размышлений (`reasoning_effort=low`) GLM-5.4 отвечает сразу и ход размышлений не возвращает, поэтому по умолчанию стоит `max`.
 
 **GitHub:** https://github.com/zcsotikda-gif/VPd06-bdu-ai-helper
 
